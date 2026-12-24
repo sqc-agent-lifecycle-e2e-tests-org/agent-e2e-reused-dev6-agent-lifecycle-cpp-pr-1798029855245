@@ -1,4 +1,5 @@
 int pullRequestValue() {
-    int* value = nullptr;
+    int number = 0;
+    int* value = &number;
     return *value;
 }
